@@ -2,6 +2,12 @@
 
 An original dark-gold evaluation workspace for replaying and grading synthetic AI-agent action logs. Built with Python, FastAPI, Pydantic and a responsive vanilla JavaScript dashboard.
 
+## Live demo
+
+**[Open AgentBench Studio](https://agentbench-studio-raj.onrender.com/)** · [API documentation](https://agentbench-studio-raj.onrender.com/docs) · [Health endpoint](https://agentbench-studio-raj.onrender.com/api/health)
+
+Hosted on Render Free (Singapore). The public dashboard, live custom evaluation and health endpoint were verified. The 55 automated Python tests passed locally and the GitHub Actions CI workflow completed successfully.
+
 ## What is included
 - **10 benchmark suites / 30 synthetic trajectories**, with reference, degraded and boundary-violation fixtures.
 - Stateful replay, approved action rules, preconditions, ordered milestones, hard safety gating, weighted scoring, error recovery and efficiency checks.
